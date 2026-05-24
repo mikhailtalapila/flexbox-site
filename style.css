@@ -1,0 +1,162 @@
+html {
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+*,
+*::after,
+*::before {
+  box-sizing: inherit;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background-color: black;
+}
+header,
+footer,
+.hero {
+  background-color: #1f2937;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+header {
+  height: 72px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+footer {
+  display: flex;
+  height: 72px;
+  justify-content: center;
+  align-items: center;
+}
+ul {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+.logo {
+  padding: 25px;
+  margin-left: 260px;
+  margin-right: auto;
+  flex-shrink: 0;
+}
+.links {
+  padding: 10px 260px;
+  flex-shrink: 0;
+  font-weight: 300;
+}
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 20px;
+  padding: 100px;
+}
+.hero-image {
+  background-color: grey;
+  padding: 100px;
+}
+
+.hero-main-text {
+  text-align: start;
+  font-size: 25px;
+}
+.hero-text-body {
+  text-align: start;
+  font-size: 15px;
+}
+.hero-signup-button {
+  text-align: start;
+}
+.signup-button {
+  background-color: #3882f6;
+  color: white;
+  padding: 8px 20px;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+}
+.random-info,
+.call-to-action {
+  background-color: white;
+  padding: 30px 150px;
+}
+.random-info-text {
+  padding: 20px;
+  font-weight: bold;
+  font-size: 25px;
+}
+.inspiring-quote {
+  background-color: grey;
+}
+.subtext-group {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.subtext-item-group {
+  flex: 1 1 25%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.subtext-image {
+  border: 2px solid #3882f6;
+  height: 150px;
+  width: 150px;
+}
+.inspiring-quote {
+  display: flex;
+  color: white;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 100px;
+}
+.inspiring-quote-text {
+  font-style: italic;
+  font-size: 25px;
+}
+.inspiring-quote-author {
+  align-self: center;
+  font-weight: bold;
+}
+.call-to-action {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.call-to-action-modal {
+  background-color: #3882f6;
+  padding: 20px 35px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+.call-to-action-text {
+  margin: auto;
+}
+.call-to-action-button {
+  padding: 5px 15px;
+  background-color: #3882f6;
+  color: white;
+  border: 1px solid white;
+}
